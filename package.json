@@ -1,0 +1,8 @@
+{
+  "name": "ai-code-wizard-cordova",
+  "version": "1.0.0",
+  "description": "Cordova wrapper for AI Code Wizard demo",
+  "scripts": {
+    "build-android": "cordova build android --release"
+  }
+}
